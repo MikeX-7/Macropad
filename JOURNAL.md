@@ -12,7 +12,7 @@ I started by drawing on paper a compact desktop macropad. The target feature set
    
 I wanted the device to provide quick volume and mute control while also showing information on its own screen.
 
-![Macropad 3D design overview](macropad/sketch.jpg)
+![Sketch](sketch.jpg)
 
 **Total time spent: 3 hours (estimated)**
 
