@@ -1,18 +1,18 @@
 ---
 title: "RP2040-Zero 3x3 Macropad"
 author: "MikeX-7"
-description: "A compact QMK-powered 3x3 macropad with a rotary encoder, four RGB LEDs, and an 80x160 ST7735S SPI display."
+description: "A compact QMK-powered 3x3 macropad with a rotary encoder, four RGB LEDs, and an oled display."
 created_at: "2026-12-8"
 ---
 
 
 # 2026-11-29: Research and project planning
 
-I started by drawing on paper a compact desktop macropad. The target feature set was a 3x3 grid of tactile keys, a rotary encoder with a push button, four RGB LEDs, and a small 80x160 ST7735S display connected over SPI. Then i found the parts.
+I started by drawing on paper a compact desktop macropad. The target feature set was a 3x3 grid of tactile keys, a rotary encoder with a push button, four RGB LEDs, and a small display. Then i found the parts.
    
 I wanted the device to provide quick volume and mute control while also showing information on its own screen.
 
-![Macropad 3D design overview](images/fusion360-case-model.webp)
+![Macropad 3D design overview](macropad/sketch.jpg)
 
 **Total time spent: 3 hours (estimated)**
 
