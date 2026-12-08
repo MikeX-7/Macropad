@@ -39,7 +39,6 @@ Pin assignments configured in the current project:
    ```bash
    qmk compile -kb macropad_prototype -km default
 
-## BOM
 
 ---
 https://www.skroutz.gr/s/45021327/Haitronic-Othoni-LCD-0-96-HS4557.html#description: "Haitronic Οθόνη LCD 0.96" (HS4557)"
