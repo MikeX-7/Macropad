@@ -9,15 +9,14 @@ I wanted a compact custom macropad that combines physical keys, rotary volume/mu
 
 ### 3D Model
 
-![Full 3D Model]("images/3dmodel.png")
+![Full 3D Model](3dmodel.png)
 
 ### PCB
 
-![PCB Layout]("images/pcb.png")
-
+![PCB Layout](pcb.png)
 ### Schematic
 
-![Schematic]("images/schematic.png")
+![Schematic](schematic.png)
 
 
 Pin assignments configured in the current project:
