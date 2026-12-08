@@ -40,4 +40,4 @@ Pin assignments configured in the current project:
    qmk compile -kb macropad_prototype -km default
 
 ## BOM
--![LCD](https://www.skroutz.gr/s/45021327/Haitronic-Othoni-LCD-0-96-HS4557.html#description)
+-https://www.skroutz.gr/s/45021327/Haitronic-Othoni-LCD-0-96-HS4557.html#description
