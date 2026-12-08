@@ -39,14 +39,14 @@ Pin assignments configured in the current project:
    ```bash
    qmk compile -kb macropad_prototype -km default
 
+## BOM
 
----
-https://www.skroutz.gr/s/45021327/Haitronic-Othoni-LCD-0-96-HS4557.html#description: "Haitronic Οθόνη LCD 0.96" (HS4557)"
-https://www.skroutz.gr/s/36811081/Waveshare-RP2040-Mini-Zero.html: "Waveshare RP2040 Mini Zero"
-https://www.skroutz.gr/s/42751930/Glorious-Switches-Pliktrologiou-GAKC-387-Linear-120tmch-5-pin.html: "Glorious Switches GAKC-387 Linear"
-https://www.skroutz.gr/s/44589134/Haitronic-Aisthitiras-%CE%99chou-HR0594.html: "rotary encoder"
-https://www.skroutz.gr/s/64659029/diotec-1n4148-diodos-rectifier-me-tasi-100v-kai-entasi-0-2a-10tmch-1n4148.html: "Diotec 1N4148"
-https://www.skroutz.gr/s/58750666/8-Bit-Ws2812-5050-Rgb-Led-Lights-Built-in-Full-color-Stick.html?product_id=142071083: "Leds"
-https://www.skroutz.gr/s/46624417/46435-2-54mm-Single-Row-Male-1x40-Pin-Header-Connector.html?product_id=110137407: "Pin header for the display"
----
+1. https://www.skroutz.gr/s/45021327/Haitronic-Othoni-LCD-0-96-HS4557.html#description: "Haitronic Οθόνη LCD 0.96" (HS4557)": 4.96€
+2. https://grobotronics.com/waveshare-rp2040-mini.html?srsltid=AY6E960UlE7CHqzKkR5vowzHS4BY-tLukxOH_sA8I-BtqD_QxwGCQiK-: "Waveshare RP2040 Mini Zero": 6.40€
+3. https://www.skroutz.gr/s/42751930/Glorious-Switches-Pliktrologiou-GAKC-387-Linear-120tmch-5-pin.html: "Glorious Switches GAKC-387 Linear": 18.90€
+4. https://www.skroutz.gr/s/44589134/Haitronic-Aisthitiras-%CE%99chou-HR0594.html: "rotary encoder": 1.80€
+5. https://www.skroutz.gr/s/64659029/diotec-1n4148-diodos-rectifier-me-tasi-100v-kai-entasi-0-2a-10tmch-1n4148.html: "Diotec 1N4148": 0.20€
+6. https://www.skroutz.gr/s/58750666/8-Bit-Ws2812-5050-Rgb-Led-Lights-Built-in-Full-color-Stick.html?product_id=142071083: "Leds": 1.80€
+7. https://www.skroutz.gr/s/46624417/46435-2-54mm-Single-Row-Male-1x40-Pin-Header-Connector.html?product_id=110137407: "Pin header for the display": 0.35€
+
 
