@@ -12,7 +12,7 @@ I started by drawing on paper a compact desktop macropad. The target feature set
    
 I wanted the device to provide quick volume and mute control while also showing information on its own screen.
 
-![Sketch](sketch.jpg)
+![Sketch](Images/sketch.jpg)
 
 **Total time spent: 3 hours (estimated)**
 
@@ -22,7 +22,7 @@ I started the schematic into KiCad and arranged all the components. The parts in
 
 Because this is my first project i didn't know how to put the display in so asked a friend, who by the way made me interested about hackclub, and gave me the idea to add the 1x8 pin. I also added net labels to be more organized.  
 
-![KiCad macropad PCB layout](schematic.png)
+![KiCad macropad PCB layout](Images/schematic.png)
 
 **Total time spent: 5 hours (estimated)**
 
@@ -30,7 +30,7 @@ Because this is my first project i didn't know how to put the display in so aske
 
 I developed the PCB layout for the macropad in KiCad, bringing the key matrix and the supporting components together on one board. At first, I had a hard time with wiring but after i saw a lot of other PCB and little advice from my friend ia came through and managed to finish the wiring and end up with a good result.
 
-![KiCad PCB](pcb.png)
+![KiCad PCB](Images/pcb.png)
 
 **Total time spent: 5 hours (estimated)**
 
@@ -41,15 +41,15 @@ The project also includes a display over SPI and four RGB LEDs.
 
 If you ask me this is the most dificult part.
 
-![code](code1.png)
-![code](code2.png)
+![code](Images/code1.png)
+![code](Images/code2.png)
 
 **Total time spent: 4 hours (estimated)**
 
 # 2026-12-03: QMK firmware and coding
 I continued on the firmware. I wanted it to be flexible so i didn't decided all the features yet but I finished the layout.
 
-![KiCad PCB](code3.png)
+![KiCad PCB](Images/code3.png)
 **Total time spent: 4 hours (estimated)**
 
 
@@ -59,7 +59,7 @@ I designed the bottom part of enclosure in Fusion 360. This was also very dificu
 
 
 
-![Fusion 360 macropad enclosure model](bottom.png)
+![Fusion 360 macropad enclosure model](Images/bottom.png)
 
 **Total time spent: 5 hours (estimated)**
 
@@ -67,7 +67,7 @@ I designed the bottom part of enclosure in Fusion 360. This was also very dificu
 
 I designed the top of the enclosure. This felt a lot easier from yesterday because i learned a lot.
 
-![Enclosure model used as a reference during testing and fit checks](top.png)
+![Enclosure model used as a reference during testing and fit checks](Images/top.png)
 
 **Total time spent: 4 hours (estimated)**
 
@@ -77,7 +77,7 @@ I brought the pcb and the case together for the final macropad. I did make some 
 
 The design is finished! And i can't wait to start to build it! Peace :)
 
-![Macropad enclosure and component arrangement](3dmodel.png)
+![Macropad enclosure and component arrangement](Images/3dmodel.png)
 
 **Total time spent: 4 hours (estimated)**
 
