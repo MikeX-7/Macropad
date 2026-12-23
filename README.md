@@ -27,11 +27,12 @@ Pin assignments configured in the current project:
 
 ## How to Assemble
 
-1. **Print and inspect the enclosure:** 3D print the top and bottom housing parts and check fitment for the switches, rotary encoder, and ST7735S display.
-2. **Prepare the switches and matrix:** Mount the nine switches in the 3x3 layout and wire the rows (`GP7`–`GP9`) and columns (`GP10`–`GP12`) in a `COL2ROW` configuration.
-3. **Wire the rotary encoder:** Connect the encoder rotary pins to `GP13` and `GP14`, and the push-button switch to `GP15`.
-4. **Wire the RGB LEDs and display:** Connect the 4 RGB LEDs data line to `GP0`, and wire the ST7735S display to `SPI0` (`GP2` SCK, `GP3` MOSI, `GP4` RST, `GP5` DC, `GP6` CS) along with power and ground.
-5. **Close the enclosure:** Seat the RP2040-Zero, wiring, switches, encoder, and display inside the case and secure the housing.
+1. **Print and inspect the enclosure:** 3D print the top and bottom parts of the case and check the if the PCB, switches, rotary encoder, and ST7735S display fit.
+2. **Prepare the PCB:** Solder the nine switches, rotary encoder, RGB LEDs, and required components onto their designated PCB footprints.
+3. **Install the microcontroller:** Mount the RP2040-Zero onto the PCB using its designated connections.
+4. **Install the display:** Connect and mount the ST7735S display using the PCB connections.
+5. **Test the PCB:** Connect the macropad to a computer and verify that everything is functioning correctly.
+6. **Close the enclosure:** Place the PCB inside the bottom housing, ensure all components are properly aligned, and close it with the top housing.
 
 ## How to Flash
 
