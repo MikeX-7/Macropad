@@ -40,8 +40,8 @@ Pin assignments configured in the current project:
    ```bash
    qmk compile -kb macropad_prototype -km default
 2. **Enter bootloader mode:** Disconnect the RP2040-Zero from the USB port. Hold down the BOOT button while connecting it to your computer via USB. Release the button once the board enters bootloader mode.
-3. **Flash the firmware:** Locate the generated '.uf2' firmware file in the QMK firmware directory. Copy the '.uf2' file to the 'RPI-RP2' USB drive that appears on your computer.
-4. **Wait for installation:** The board will automatically restart after the firmware has been copied. The 'RPI-RP2' drive will disappear when flashing is complete.
+3. **Flash the firmware:** Locate the generated `.uf2` firmware file in the QMK firmware directory. Copy the `.uf2` file to the `RPI-RP2` USB drive that appears on your computer.
+4. **Wait for installation:** The board will automatically restart after the firmware has been copied. The `RPI-RP2` drive will disappear when flashing is complete.
 5. **Test the macropad:** Check that everything is functioning correctly.
 
 ## BOM
