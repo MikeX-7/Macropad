@@ -49,4 +49,17 @@ Pin assignments configured in the current project:
 6. https://www.skroutz.gr/s/58750666/8-Bit-Ws2812-5050-Rgb-Led-Lights-Built-in-Full-color-Stick.html?product_id=142071083: "Leds": 1.80€
 7. https://www.skroutz.gr/s/46624417/46435-2-54mm-Single-Row-Male-1x40-Pin-Header-Connector.html?product_id=110137407: "Pin header for the display": 0.35€
 
+| Link | Part Name | Cost |
+| :--- | :---: | ---: |
+| [Display](https://www.skroutz.gr/s/45021327/Haitronic-Othoni-LCD-0-96-HS4557.html#description) | Haitronic Display LCD 0.96 | 4.96€ |
+| [Microcontroler](https://grobotronics.com/waveshare-rp2040-mini.html?srsltid=AY6E960UlE7CHqzKkR5vowzHS4BY-tLukxOH_sA8I-BtqD_QxwGCQiK-) | Waveshare RP2040 Mini Zero | 6.40€ |
+| [Switches](https://www.skroutz.gr/s/42751930/Glorious-Switches-Pliktrologiou-GAKC-387-Linear-120tmch-5-pin.html) | Glorious Switches GAKC-387 Linear | 18.90€ |
+| [Rotary Encoder](https://www.skroutz.gr/s/44589134/Haitronic-Aisthitiras-%CE%99chou-HR0594.html) | Haitronic Rotary Encoder | 1.80€ |
+| [Diode](https://www.skroutz.gr/s/64659029/diotec-1n4148-diodos-rectifier-me-tasi-100v-kai-entasi-0-2a-10tmch-1n4148.html) | Diotec 1N4148 | 0.20€ |
+| [Leds](https://grobotronics.com/led-8mm-rgb-programmable-ws2812-clone.html) | LED SMD 5050 RGB Programmable - SK6812 | 0.3€ |
+| [Pin Header](https://www.skroutz.gr/s/46624417/46435-2-54mm-Single-Row-Male-1x40-Pin-Header-Connector.html?product_id=110137407) | 2.54mm Single Row Male 1x40 Pin Header Connector - For the display| 0.35€ |
+| [PCB](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010&spm=Jlcpcb.Instantquote.1008&_t=1798047020014&up_spm=Jlcpcb.Loginpage.1003) | The PCB | 2$ |
+| [Screws](https://www.skroutz.gr/s/39163645/FFG-Michanovida-Pompe-Galvanize-DIN-7985-me-Diametro-3mm-kai-Mikos-12mm-34651.html?product_id=134467581&sponsored=listing) | Screw 3mm x 12mm | 0.2€ |
+| [Keycaps](https://dreamify.gr/products/plektro-me-diko-sou-symvolo-dreamify-studio?_pos=1&_sid=37c62dc5a&_ss=r) | Costumizable Keycaps | 2€ |
+
 
