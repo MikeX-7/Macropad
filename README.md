@@ -51,8 +51,8 @@ Pin assignments configured in the current project:
 | [Leds](https://grobotronics.com/led-8mm-rgb-programmable-ws2812-clone.html) | LED SMD 5050 RGB Programmable - SK6812 | 4pcs x 0.3€ = 1.2€ = 1.28$ |
 | [Pin Header](https://www.skroutz.gr/s/46624417/46435-2-54mm-Single-Row-Male-1x40-Pin-Header-Connector.html?product_id=110137407) | 2.54mm Single Row Male 1x40 Pin Header Connector - For the display| 0.35€ = 0.37$ |
 | [PCB](https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010&spm=Jlcpcb.Instantquote.1008&_t=1798047020014&up_spm=Jlcpcb.Loginpage.1003) | The PCB | 2$ |
-| [Screws](https://www.skroutz.gr/s/39163645/FFG-Michanovida-Pompe-Galvanize-DIN-7985-me-Diametro-3mm-kai-Mikos-12mm-34651.html?product_id=134467581&sponsored=listing) | Screw 3mm x 12mm | 4 x 0.2€ = 0.8€ = 0.85$ |
-| [Keycaps](https://dreamify.gr/products/plektro-me-diko-sou-symvolo-dreamify-studio?_pos=1&_sid=37c62dc5a&_ss=r) | Costumizable Keycaps | 9 x 2€ = 18€ = 19.21$ |
+| [Screws](https://www.skroutz.gr/s/39163645/FFG-Michanovida-Pompe-Galvanize-DIN-7985-me-Diametro-3mm-kai-Mikos-12mm-34651.html?product_id=134467581&sponsored=listing) | Screw 3mm x 12mm | 4pcs x 0.2€ = 0.8€ = 0.85$ |
+| [Keycaps](https://dreamify.gr/products/plektro-me-diko-sou-symvolo-dreamify-studio?_pos=1&_sid=37c62dc5a&_ss=r) | Costumizable Keycaps | 9pcs x 2€ = 18€ = 19.21$ |
 | Total | Macropad |  54,48€ = 58.49 $ |
 
 
